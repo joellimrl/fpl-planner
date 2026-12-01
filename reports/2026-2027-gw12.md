@@ -1,6 +1,6 @@
 # FPL numerical review after GW12
 
-Data collected: 2026-11-30T15:51:19.449103+00:00. Model: 0.2.0. Forecast events: 13, 14, 15, 16, 17, 18.
+Data collected: 2026-12-01T07:06:40.098805+00:00. Model: 0.2.0. Forecast events: 13, 14, 15, 16, 17, 18.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -54,7 +54,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Van Hecke | £5.3m | 4.94 | 25.68 | 79.3 |
 | Silva | £5.1m | 3.74 | 25.57 | 79.3 |
 | Konsa | £4.9m | 3.57 | 25.31 | 74.7 |
-| Jacquet | £5.1m | 4.97 | 25.12 | 78.2 |
+| Jacquet | £5.2m | 4.97 | 25.12 | 78.2 |
 | Ajer | £4.5m | 3.97 | 25.08 | 79.3 |
 | Virgil | £6.4m | 4.97 | 25.01 | 79.3 |
 | Justin | £4.6m | 3.62 | 24.91 | 78.0 |
@@ -68,10 +68,10 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Tavernier | £6.8m | 4.52 | 29.43 | 76.0 |
-| Wirtz | £7.6m | 4.86 | 26.40 | 73.0 |
+| Tavernier | £6.9m | 4.52 | 29.43 | 76.0 |
+| Wirtz | £7.7m | 4.86 | 26.40 | 73.0 |
 | Groß | £6.4m | 3.83 | 24.44 | 78.0 |
-| Barnes | £6.0m | 4.54 | 23.48 | 78.2 |
+| Barnes | £6.1m | 4.54 | 23.48 | 78.2 |
 | McAtee | £5.5m | 3.65 | 23.24 | 72.5 |
 | B.Fernandes | £11.6m | 3.50 | 22.64 | 72.3 |
 | Gibbs-White | £7.8m | 3.41 | 22.41 | 73.3 |
@@ -90,16 +90,16 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Haaland | £15.7m | 4.44 | 28.84 | 78.7 |
 | Evanilson | £6.7m | 4.37 | 28.31 | 74.6 |
-| Isak | £9.4m | 4.77 | 26.04 | 70.2 |
+| Isak | £9.5m | 4.77 | 26.04 | 70.2 |
 | N.Jackson | £7.3m | 4.07 | 25.27 | 69.6 |
 | Barry | £5.7m | 4.25 | 25.19 | 74.3 |
-| McBurnie | £5.5m | 4.41 | 24.63 | 77.5 |
+| McBurnie | £5.6m | 4.41 | 24.63 | 77.5 |
 | Calvert-Lewin | £6.1m | 3.85 | 23.89 | 75.6 |
 | Havertz | £7.4m | 3.23 | 21.97 | 66.7 |
 | Delap | £5.3m | 2.62 | 17.15 | 69.6 |
 | Strand Larsen | £5.9m | 2.79 | 16.24 | 53.4 |
 | Solanke | £5.8m | 2.81 | 15.66 | 54.8 |
-| Kostoulas | £5.7m | 2.39 | 14.95 | 52.1 |
+| Kostoulas | £5.6m | 2.39 | 14.95 | 52.1 |
 | Marmoush | £7.0m | 2.58 | 14.62 | 55.1 |
 | Emersonn | £5.4m | 2.60 | 14.38 | 53.3 |
 | Gonzalo | £5.7m | 2.28 | 14.05 | 58.8 |
