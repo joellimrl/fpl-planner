@@ -1,6 +1,6 @@
 # FPL numerical review after GW14
 
-Data collected: 2026-12-07T15:51:00.010747+00:00. Model: 0.2.0. Forecast events: 15, 16, 17, 18, 19, 20.
+Data collected: 2026-12-10T07:00:19.528146+00:00. Model: 0.2.0. Forecast events: 15, 16, 17, 18, 19, 20.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -70,7 +70,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Wirtz | £8.0m | 4.15 | 26.25 | 74.2 |
 | Barnes | £6.4m | 4.67 | 26.25 | 78.9 |
-| Gibbs-White | £7.9m | 4.33 | 26.16 | 75.5 |
+| Gibbs-White | £8.0m | 4.33 | 26.16 | 75.5 |
 | Rudoni | £5.1m | 4.46 | 25.03 | 72.6 |
 | Groß | £6.4m | 4.10 | 24.66 | 78.8 |
 | Tavernier | £7.0m | 3.58 | 24.64 | 67.7 |
@@ -79,7 +79,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Gomez | £5.1m | 3.62 | 21.70 | 72.2 |
 | O.Dango | £6.2m | 3.36 | 21.55 | 60.0 |
 | Ødegaard | £6.6m | 3.38 | 21.46 | 70.1 |
-| Lewis-Potter | £5.5m | 3.30 | 21.22 | 67.3 |
+| Lewis-Potter | £5.6m | 3.30 | 21.22 | 67.3 |
 | Garner | £6.0m | 3.15 | 21.12 | 76.9 |
 | Neto | £6.5m | 3.14 | 21.12 | 67.7 |
 | Rogers | £8.0m | 3.00 | 20.93 | 79.2 |
