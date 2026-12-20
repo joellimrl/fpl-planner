@@ -1,6 +1,6 @@
 # FPL numerical review after GW15
 
-Data collected: 2026-12-19T14:26:47.480552+00:00. Model: 0.2.0. Forecast events: 17, 18, 19, 20, 21, 22.
+Data collected: 2026-12-20T01:17:02.510377+00:00. Model: 0.2.0. Forecast events: 17, 18, 19, 20, 21, 22.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -51,18 +51,18 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Muharemović | £5.4m | 4.29 | 27.76 | 79.8 |
 | Hill | £5.9m | 4.51 | 27.12 | 79.8 |
 | Ajayi | £4.2m | 4.41 | 26.86 | 78.1 |
-| Jacquet | £5.2m | 3.95 | 26.53 | 79.2 |
+| Jacquet | £5.3m | 3.95 | 26.53 | 79.2 |
 | Gabriel | £8.3m | 4.44 | 26.05 | 79.8 |
-| Silva | £5.2m | 4.26 | 25.50 | 79.8 |
+| Silva | £5.3m | 4.26 | 25.50 | 79.8 |
 | Branthwaite | £5.5m | 4.99 | 25.25 | 75.2 |
 | Vuskovic | £5.6m | 4.35 | 25.07 | 75.5 |
-| De Cuyper | £5.7m | 4.30 | 25.02 | 72.1 |
+| De Cuyper | £5.8m | 4.30 | 25.02 | 72.1 |
 | Hall | £5.2m | 3.80 | 24.48 | 79.8 |
 | Elvedi | £4.5m | 3.55 | 23.13 | 72.4 |
-| Araujo | £5.5m | 3.40 | 23.06 | 65.8 |
 | Mendy | £4.1m | 3.44 | 20.93 | 67.7 |
 | O'Nien | £3.9m | 3.39 | 20.65 | 66.3 |
 | Ajer | £4.7m | 3.52 | 20.32 | 67.1 |
+| Justin | £4.6m | 3.06 | 20.13 | 72.7 |
 
 ### Midfielders
 
@@ -82,17 +82,17 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Garner | £6.0m | 3.99 | 22.42 | 77.5 |
 | Neto | £6.5m | 3.82 | 21.88 | 69.8 |
 | Szoboszlai | £6.9m | 2.99 | 21.53 | 65.8 |
-| Lewis-Potter | £5.6m | 3.76 | 21.51 | 67.4 |
+| Lewis-Potter | £5.7m | 3.76 | 21.51 | 67.4 |
 
 ### Forwards
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Haaland | £15.8m | 4.89 | 28.39 | 79.5 |
+| Haaland | £15.9m | 4.89 | 28.39 | 79.5 |
 | N.Jackson | £7.1m | 4.06 | 27.06 | 68.7 |
 | Barry | £5.7m | 4.54 | 25.65 | 72.1 |
 | Calvert-Lewin | £6.4m | 4.28 | 25.55 | 77.7 |
-| Isak | £9.3m | 3.42 | 25.40 | 69.7 |
+| Isak | £9.2m | 3.42 | 25.40 | 69.7 |
 | Evanilson | £6.8m | 3.63 | 24.78 | 73.2 |
 | Havertz | £7.4m | 3.84 | 20.24 | 59.0 |
 | Thomas-Asante | £5.0m | 3.34 | 18.05 | 50.7 |
