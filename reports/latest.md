@@ -1,6 +1,6 @@
 # FPL numerical review after GW15
 
-Data collected: 2026-12-20T01:17:02.510377+00:00. Model: 0.2.0. Forecast events: 17, 18, 19, 20, 21, 22.
+Data collected: 2026-12-22T02:17:02.359516+00:00. Model: 0.2.0. Forecast events: 17, 18, 19, 20, 21, 22.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -30,7 +30,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Tzolakis | £4.7m | 5.08 | 30.75 | 79.8 |
 | Trafford | £5.2m | 3.96 | 25.80 | 79.8 |
-| Verbruggen | £4.9m | 4.53 | 25.76 | 79.8 |
+| Verbruggen | £5.0m | 4.53 | 25.76 | 79.8 |
 | Raya | £6.2m | 3.38 | 20.95 | 78.3 |
 | A.Becker | £5.5m | 3.21 | 20.57 | 79.8 |
 | Roefs | £4.8m | 3.48 | 20.38 | 79.8 |
@@ -58,11 +58,11 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Vuskovic | £5.6m | 4.35 | 25.07 | 75.5 |
 | De Cuyper | £5.8m | 4.30 | 25.02 | 72.1 |
 | Hall | £5.2m | 3.80 | 24.48 | 79.8 |
+| Murillo | £5.5m | 4.01 | 23.44 | 79.8 |
 | Elvedi | £4.5m | 3.55 | 23.13 | 72.4 |
 | Mendy | £4.1m | 3.44 | 20.93 | 67.7 |
 | O'Nien | £3.9m | 3.39 | 20.65 | 66.3 |
 | Ajer | £4.7m | 3.52 | 20.32 | 67.1 |
-| Justin | £4.6m | 3.06 | 20.13 | 72.7 |
 
 ### Midfielders
 
@@ -70,19 +70,19 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Wirtz | £8.1m | 4.03 | 29.01 | 75.2 |
 | Groß | £6.4m | 4.36 | 26.85 | 79.1 |
-| Ødegaard | £6.7m | 4.73 | 25.40 | 71.8 |
+| Ødegaard | £6.8m | 4.73 | 25.40 | 71.8 |
 | Gibbs-White | £8.0m | 4.58 | 24.80 | 76.4 |
 | Barnes | £6.5m | 4.09 | 24.67 | 77.1 |
 | Rudoni | £5.1m | 4.29 | 23.89 | 73.9 |
 | Gomez | £5.0m | 3.85 | 23.46 | 73.5 |
 | B.Fernandes | £11.7m | 4.12 | 23.42 | 75.8 |
 | Dewsbury-Hall | £6.7m | 4.21 | 23.41 | 77.8 |
-| Tavernier | £6.9m | 3.53 | 23.34 | 67.1 |
+| Tavernier | £6.8m | 3.53 | 23.34 | 67.1 |
 | Rogers | £8.0m | 4.02 | 22.89 | 79.4 |
-| Garner | £6.0m | 3.99 | 22.42 | 77.5 |
-| Neto | £6.5m | 3.82 | 21.88 | 69.8 |
+| Neto | £6.6m | 3.82 | 21.88 | 69.8 |
 | Szoboszlai | £6.9m | 2.99 | 21.53 | 65.8 |
 | Lewis-Potter | £5.7m | 3.76 | 21.51 | 67.4 |
+| O.Dango | £6.3m | 3.58 | 20.51 | 59.1 |
 
 ### Forwards
 
@@ -91,7 +91,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Haaland | £15.9m | 4.89 | 28.39 | 79.5 |
 | N.Jackson | £7.1m | 4.06 | 27.06 | 68.7 |
 | Barry | £5.7m | 4.54 | 25.65 | 72.1 |
-| Calvert-Lewin | £6.4m | 4.28 | 25.55 | 77.7 |
+| Calvert-Lewin | £6.5m | 4.28 | 25.55 | 77.7 |
 | Isak | £9.2m | 3.42 | 25.40 | 69.7 |
 | Evanilson | £6.8m | 3.63 | 24.78 | 73.2 |
 | Havertz | £7.4m | 3.84 | 20.24 | 59.0 |
@@ -99,10 +99,10 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Delap | £5.3m | 3.24 | 17.28 | 59.2 |
 | Muniz | £5.3m | 2.66 | 17.11 | 50.9 |
 | Thiago | £7.8m | 3.07 | 17.07 | 51.9 |
-| Mateta | £6.4m | 2.65 | 17.01 | 36.8 |
 | Kostoulas | £5.4m | 2.73 | 16.94 | 49.2 |
 | Solanke | £5.8m | 2.80 | 15.85 | 56.4 |
 | Emersonn | £5.3m | 2.26 | 14.83 | 54.4 |
+| Marmoush | £7.0m | 2.30 | 13.20 | 43.1 |
 
 ## Sources
 
