@@ -1,6 +1,6 @@
-# FPL numerical review after GW16
+# FPL numerical review after GW17
 
-Data collected: 2026-12-28T02:59:28.797125+00:00. Model: 0.2.0. Forecast events: 18, 19, 20, 21, 22, 23.
+Data collected: 2026-12-28T22:48:25.180013+00:00. Model: 0.2.0. Forecast events: 18, 19, 20, 21, 22, 23.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -18,7 +18,7 @@ This public report contains league-wide research only, never a private squad or 
 
 Retrospective check of historical rows, not a decision backtest: current player clubs/positions and current data revisions can leak metadata. Historical injuries, prices and squad finances are unavailable. Availability is neutralised. No predictive superiority is claimed.
 
-Observations: 1077; model MAE: 1.9715; four-week points-average MAE: 2.0896. Lower error is better; this is not an unbiased strategy comparison.
+Observations: 1094; model MAE: 1.9398; four-week points-average MAE: 2.0404. Lower error is better; this is not an unbiased strategy comparison.
 
 ## Rankings by position
 
@@ -28,81 +28,81 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Tzolakis | £4.7m | 4.56 | 27.27 | 80.0 |
-| Verbruggen | £5.0m | 4.63 | 26.19 | 80.0 |
-| Trafford | £5.2m | 4.15 | 25.61 | 80.0 |
-| A.Becker | £5.5m | 2.91 | 21.23 | 80.0 |
-| Leno | £4.5m | 3.27 | 20.44 | 80.0 |
-| Raya | £6.2m | 3.75 | 20.38 | 78.7 |
-| Roefs | £4.8m | 3.09 | 19.25 | 80.0 |
-| Kelleher | £5.0m | 3.35 | 19.05 | 71.6 |
-| Kinsky | £4.5m | 2.73 | 18.50 | 80.0 |
-| Horníček | £5.0m | 3.45 | 17.53 | 80.0 |
-| Suzuki | £5.1m | 2.76 | 16.99 | 78.9 |
-| Donnarumma | £5.3m | 2.85 | 16.46 | 80.0 |
-| Petrović | £4.5m | 2.44 | 15.62 | 80.0 |
-| Pickford | £5.5m | 2.39 | 15.56 | 80.0 |
-| Rushworth | £4.4m | 2.22 | 15.35 | 80.0 |
+| Tzolakis | £4.7m | 4.64 | 27.51 | 80.1 |
+| Verbruggen | £5.0m | 4.62 | 26.24 | 80.1 |
+| Trafford | £5.2m | 4.01 | 24.76 | 80.1 |
+| Kinsky | £4.5m | 3.19 | 21.79 | 80.1 |
+| A.Becker | £5.5m | 2.78 | 20.54 | 80.1 |
+| Raya | £6.2m | 3.72 | 20.03 | 79.0 |
+| Leno | £4.5m | 3.10 | 19.48 | 80.1 |
+| Suzuki | £5.1m | 3.06 | 18.97 | 79.1 |
+| Roefs | £4.8m | 2.96 | 18.67 | 80.1 |
+| Horníček | £5.0m | 3.52 | 17.50 | 80.1 |
+| Donnarumma | £5.3m | 3.02 | 17.19 | 80.1 |
+| Kelleher | £5.0m | 2.90 | 16.50 | 60.6 |
+| Petrović | £4.5m | 2.57 | 16.41 | 80.1 |
+| Pickford | £5.5m | 2.40 | 15.84 | 80.1 |
+| Rushworth | £4.4m | 2.13 | 14.60 | 80.1 |
 
 ### Defenders
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Silva | £5.3m | 4.99 | 29.17 | 80.0 |
-| Muharemović | £5.5m | 4.36 | 27.85 | 80.0 |
-| De Cuyper | £5.8m | 4.58 | 27.83 | 72.9 |
-| Jacquet | £5.3m | 3.70 | 26.90 | 79.4 |
-| Hill | £6.0m | 4.40 | 26.28 | 80.0 |
-| Ajayi | £4.2m | 4.13 | 25.49 | 78.5 |
-| Hall | £5.2m | 4.69 | 24.84 | 79.9 |
-| Vuskovic | £5.6m | 4.17 | 24.27 | 76.3 |
-| Branthwaite | £5.5m | 3.86 | 24.02 | 76.0 |
-| Gabriel | £8.4m | 4.17 | 23.10 | 80.0 |
-| Elvedi | £4.5m | 3.61 | 23.09 | 73.7 |
-| Araujo | £5.5m | 3.00 | 22.10 | 68.2 |
-| Bogle | £4.9m | 3.26 | 21.64 | 70.2 |
-| Ajer | £4.8m | 3.85 | 21.52 | 69.3 |
-| Justin | £4.6m | 3.29 | 21.20 | 69.9 |
+| De Cuyper | £5.8m | 4.68 | 28.62 | 72.8 |
+| Silva | £5.3m | 4.62 | 27.28 | 80.1 |
+| Hill | £6.0m | 4.41 | 26.50 | 80.1 |
+| Ajayi | £4.2m | 4.32 | 26.26 | 78.8 |
+| Muharemović | £5.5m | 4.10 | 26.15 | 80.1 |
+| Vuskovic | £5.6m | 4.43 | 25.91 | 77.0 |
+| Jacquet | £5.3m | 3.47 | 25.60 | 79.6 |
+| Branthwaite | £5.5m | 3.92 | 24.60 | 76.8 |
+| Elvedi | £4.5m | 3.73 | 23.76 | 74.8 |
+| Hall | £5.2m | 4.50 | 23.16 | 80.0 |
+| Bogle | £4.9m | 3.51 | 23.09 | 71.9 |
+| Gabriel | £8.4m | 4.16 | 22.60 | 80.1 |
+| Van den Berg | £4.9m | 3.99 | 22.43 | 69.9 |
+| Van Hecke | £5.1m | 3.22 | 22.40 | 67.8 |
+| Ajer | £4.8m | 3.99 | 22.17 | 71.1 |
 
 ### Midfielders
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Wirtz | £8.1m | 4.30 | 29.32 | 76.1 |
-| B.Fernandes | £11.7m | 5.20 | 27.05 | 76.5 |
-| Barnes | £6.7m | 4.64 | 26.77 | 77.7 |
-| Gomez | £5.1m | 4.13 | 26.40 | 73.1 |
-| Groß | £6.4m | 4.03 | 26.30 | 79.3 |
-| Gibbs-White | £7.9m | 3.74 | 23.66 | 77.0 |
-| Ødegaard | £6.8m | 3.90 | 23.48 | 72.1 |
-| Tavernier | £6.7m | 4.15 | 22.96 | 67.9 |
-| Garner | £6.0m | 3.88 | 22.95 | 78.0 |
-| Rudoni | £5.0m | 3.65 | 22.68 | 71.2 |
-| Adams | £5.0m | 3.85 | 22.20 | 73.3 |
-| Manzambi | £6.3m | 3.41 | 22.10 | 57.9 |
-| Rogers | £8.1m | 3.86 | 21.77 | 79.6 |
-| Neto | £6.6m | 3.83 | 21.64 | 71.5 |
-| Dewsbury-Hall | £6.6m | 3.68 | 21.60 | 78.3 |
+| Szoboszlai | £6.9m | 3.90 | 26.45 | 68.6 |
+| Groß | £6.4m | 3.96 | 26.13 | 79.5 |
+| Barnes | £6.7m | 4.54 | 25.92 | 77.3 |
+| Wirtz | £8.1m | 3.75 | 25.74 | 67.0 |
+| B.Fernandes | £11.7m | 4.86 | 25.55 | 77.2 |
+| Gibbs-White | £7.9m | 3.87 | 24.44 | 77.6 |
+| Gomez | £5.1m | 3.74 | 24.04 | 71.6 |
+| Manzambi | £6.3m | 3.70 | 23.96 | 61.5 |
+| Ødegaard | £6.8m | 4.04 | 23.67 | 73.5 |
+| Adams | £5.0m | 3.98 | 23.02 | 74.5 |
+| Tavernier | £6.7m | 4.02 | 22.39 | 69.9 |
+| Anderson | £6.2m | 3.80 | 21.90 | 75.5 |
+| Dewsbury-Hall | £6.6m | 3.70 | 21.72 | 78.6 |
+| Neto | £6.6m | 3.77 | 21.49 | 73.0 |
+| Rogers | £8.1m | 3.71 | 21.17 | 79.8 |
 
 ### Forwards
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Calvert-Lewin | £6.5m | 4.28 | 30.32 | 78.2 |
-| Haaland | £15.9m | 5.38 | 30.22 | 79.7 |
-| N.Jackson | £7.0m | 4.06 | 27.31 | 70.2 |
-| Isak | £9.1m | 3.74 | 25.51 | 69.5 |
-| Evanilson | £6.6m | 4.39 | 23.74 | 70.8 |
-| Barry | £5.7m | 4.07 | 23.47 | 73.4 |
-| Havertz | £7.5m | 3.55 | 21.80 | 62.4 |
-| Delap | £5.3m | 3.26 | 20.46 | 59.5 |
-| Thomas-Asante | £5.0m | 3.02 | 18.64 | 55.5 |
-| Thiago | £7.9m | 3.25 | 18.24 | 55.1 |
-| Kostoulas | £5.4m | 2.63 | 17.35 | 52.7 |
-| Muniz | £5.3m | 2.70 | 16.99 | 52.4 |
-| Solanke | £5.8m | 2.44 | 16.93 | 60.0 |
-| Isidor | £5.3m | 2.63 | 14.45 | 40.9 |
-| Fernandez-Pardo | £5.8m | 2.19 | 12.92 | 32.2 |
+| Haaland | £15.9m | 5.68 | 31.74 | 79.8 |
+| N.Jackson | £7.0m | 4.38 | 29.26 | 69.9 |
+| Calvert-Lewin | £6.5m | 4.00 | 28.29 | 78.5 |
+| Isak | £9.1m | 3.98 | 27.96 | 71.3 |
+| Havertz | £7.5m | 4.09 | 24.38 | 64.6 |
+| Barry | £5.7m | 4.05 | 23.36 | 74.6 |
+| Evanilson | £6.6m | 3.96 | 21.55 | 63.6 |
+| Kostoulas | £5.4m | 2.97 | 19.72 | 54.3 |
+| Delap | £5.3m | 3.11 | 19.46 | 62.8 |
+| Thiago | £7.9m | 3.41 | 18.72 | 59.1 |
+| Solanke | £5.8m | 2.46 | 17.30 | 63.3 |
+| Thomas-Asante | £5.0m | 2.72 | 17.00 | 51.6 |
+| Muniz | £5.3m | 2.54 | 15.99 | 56.9 |
+| Fernandez-Pardo | £5.8m | 2.47 | 14.42 | 40.1 |
+| Isidor | £5.3m | 2.38 | 13.30 | 37.4 |
 
 ## Sources
 
