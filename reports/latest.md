@@ -1,6 +1,6 @@
 # FPL numerical review after GW17
 
-Data collected: 2026-12-28T22:48:25.180013+00:00. Model: 0.2.0. Forecast events: 18, 19, 20, 21, 22, 23.
+Data collected: 2026-12-29T04:46:04.602987+00:00. Model: 0.2.0. Forecast events: 18, 19, 20, 21, 22, 23.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
