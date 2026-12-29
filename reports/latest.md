@@ -1,6 +1,6 @@
 # FPL numerical review after GW17
 
-Data collected: 2026-12-29T04:46:04.602987+00:00. Model: 0.2.0. Forecast events: 18, 19, 20, 21, 22, 23.
+Data collected: 2026-12-29T21:24:29.247966+00:00. Model: 0.2.0. Forecast events: 19, 20, 21, 22, 23, 24.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -28,81 +28,81 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Tzolakis | £4.7m | 4.64 | 27.51 | 80.1 |
-| Verbruggen | £5.0m | 4.62 | 26.24 | 80.1 |
-| Trafford | £5.2m | 4.01 | 24.76 | 80.1 |
-| Kinsky | £4.5m | 3.19 | 21.79 | 80.1 |
-| A.Becker | £5.5m | 2.78 | 20.54 | 80.1 |
-| Raya | £6.2m | 3.72 | 20.03 | 79.0 |
-| Leno | £4.5m | 3.10 | 19.48 | 80.1 |
-| Suzuki | £5.1m | 3.06 | 18.97 | 79.1 |
-| Roefs | £4.8m | 2.96 | 18.67 | 80.1 |
-| Horníček | £5.0m | 3.52 | 17.50 | 80.1 |
-| Donnarumma | £5.3m | 3.02 | 17.19 | 80.1 |
-| Kelleher | £5.0m | 2.90 | 16.50 | 60.6 |
-| Petrović | £4.5m | 2.57 | 16.41 | 80.1 |
-| Pickford | £5.5m | 2.40 | 15.84 | 80.1 |
-| Rushworth | £4.4m | 2.13 | 14.60 | 80.1 |
+| Tzolakis | £4.7m | 4.73 | 26.56 | 80.1 |
+| Verbruggen | £5.0m | 4.61 | 26.22 | 80.1 |
+| Trafford | £5.2m | 4.55 | 25.08 | 80.1 |
+| Kinsky | £4.5m | 2.99 | 22.42 | 80.1 |
+| A.Becker | £5.5m | 3.75 | 20.64 | 80.1 |
+| Raya | £6.2m | 3.78 | 19.76 | 79.0 |
+| Leno | £4.5m | 3.51 | 19.25 | 80.1 |
+| Suzuki | £5.1m | 2.89 | 19.18 | 79.1 |
+| Roefs | £4.8m | 3.24 | 18.54 | 80.1 |
+| Donnarumma | £5.3m | 3.29 | 17.40 | 80.1 |
+| Horníček | £5.0m | 2.37 | 17.15 | 80.1 |
+| Kelleher | £5.0m | 2.89 | 16.55 | 60.6 |
+| Petrović | £4.5m | 2.45 | 16.47 | 80.1 |
+| Pickford | £5.5m | 2.71 | 16.22 | 80.1 |
+| Rushworth | £4.4m | 2.10 | 14.62 | 80.1 |
 
 ### Defenders
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| De Cuyper | £5.8m | 4.68 | 28.62 | 72.8 |
-| Silva | £5.3m | 4.62 | 27.28 | 80.1 |
-| Hill | £6.0m | 4.41 | 26.50 | 80.1 |
-| Ajayi | £4.2m | 4.32 | 26.26 | 78.8 |
-| Muharemović | £5.5m | 4.10 | 26.15 | 80.1 |
-| Vuskovic | £5.6m | 4.43 | 25.91 | 77.0 |
-| Jacquet | £5.3m | 3.47 | 25.60 | 79.6 |
-| Branthwaite | £5.5m | 3.92 | 24.60 | 76.8 |
-| Elvedi | £4.5m | 3.73 | 23.76 | 74.8 |
-| Hall | £5.2m | 4.50 | 23.16 | 80.0 |
-| Bogle | £4.9m | 3.51 | 23.09 | 71.9 |
-| Gabriel | £8.4m | 4.16 | 22.60 | 80.1 |
-| Van den Berg | £4.9m | 3.99 | 22.43 | 69.9 |
-| Van Hecke | £5.1m | 3.22 | 22.40 | 67.8 |
-| Ajer | £4.8m | 3.99 | 22.17 | 71.1 |
+| De Cuyper | £5.8m | 5.61 | 28.76 | 72.8 |
+| Silva | £5.3m | 4.23 | 26.70 | 80.1 |
+| Muharemović | £5.5m | 4.83 | 26.62 | 80.1 |
+| Hill | £6.0m | 4.11 | 26.14 | 80.1 |
+| Vuskovic | £5.6m | 4.76 | 25.95 | 77.0 |
+| Jacquet | £5.3m | 4.73 | 25.58 | 79.6 |
+| Ajayi | £4.2m | 4.49 | 25.24 | 78.8 |
+| Branthwaite | £5.5m | 4.00 | 24.99 | 76.8 |
+| Elvedi | £4.5m | 4.39 | 24.19 | 74.8 |
+| Bogle | £4.9m | 4.30 | 23.64 | 71.9 |
+| Van Hecke | £5.1m | 3.17 | 23.21 | 67.8 |
+| Hall | £5.2m | 3.36 | 22.77 | 80.0 |
+| Van den Berg | £4.9m | 4.07 | 22.35 | 69.9 |
+| Gabriel | £8.4m | 4.46 | 22.25 | 80.1 |
+| Ajer | £4.8m | 4.14 | 22.00 | 71.1 |
 
 ### Midfielders
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Szoboszlai | £6.9m | 3.90 | 26.45 | 68.6 |
-| Groß | £6.4m | 3.96 | 26.13 | 79.5 |
-| Barnes | £6.7m | 4.54 | 25.92 | 77.3 |
-| Wirtz | £8.1m | 3.75 | 25.74 | 67.0 |
-| B.Fernandes | £11.7m | 4.86 | 25.55 | 77.2 |
-| Gibbs-White | £7.9m | 3.87 | 24.44 | 77.6 |
-| Gomez | £5.1m | 3.74 | 24.04 | 71.6 |
-| Manzambi | £6.3m | 3.70 | 23.96 | 61.5 |
-| Ødegaard | £6.8m | 4.04 | 23.67 | 73.5 |
-| Adams | £5.0m | 3.98 | 23.02 | 74.5 |
-| Tavernier | £6.7m | 4.02 | 22.39 | 69.9 |
-| Anderson | £6.2m | 3.80 | 21.90 | 75.5 |
-| Dewsbury-Hall | £6.6m | 3.70 | 21.72 | 78.6 |
-| Neto | £6.6m | 3.77 | 21.49 | 73.0 |
-| Rogers | £8.1m | 3.71 | 21.17 | 79.8 |
+| Groß | £6.4m | 5.24 | 26.35 | 79.5 |
+| Szoboszlai | £6.9m | 4.84 | 26.18 | 68.6 |
+| B.Fernandes | £11.7m | 3.58 | 25.74 | 77.2 |
+| Barnes | £6.7m | 4.42 | 25.69 | 77.3 |
+| Wirtz | £8.1m | 4.75 | 25.45 | 67.0 |
+| Gibbs-White | £7.9m | 4.55 | 24.38 | 77.6 |
+| Gomez | £5.1m | 4.64 | 24.20 | 71.6 |
+| Manzambi | £6.3m | 3.73 | 24.10 | 61.5 |
+| Ødegaard | £6.8m | 4.63 | 23.41 | 73.5 |
+| Adams | £5.0m | 3.77 | 22.58 | 74.5 |
+| Anderson | £6.2m | 3.76 | 21.99 | 75.5 |
+| Dewsbury-Hall | £6.6m | 3.26 | 21.82 | 78.6 |
+| Tavernier | £6.7m | 3.65 | 21.55 | 69.9 |
+| Neto | £6.6m | 3.52 | 21.44 | 73.0 |
+| Rogers | £8.1m | 3.47 | 21.12 | 79.8 |
 
 ### Forwards
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Haaland | £15.9m | 5.68 | 31.74 | 79.8 |
-| N.Jackson | £7.0m | 4.38 | 29.26 | 69.9 |
-| Calvert-Lewin | £6.5m | 4.00 | 28.29 | 78.5 |
-| Isak | £9.1m | 3.98 | 27.96 | 71.3 |
-| Havertz | £7.5m | 4.09 | 24.38 | 64.6 |
-| Barry | £5.7m | 4.05 | 23.36 | 74.6 |
-| Evanilson | £6.6m | 3.96 | 21.55 | 63.6 |
-| Kostoulas | £5.4m | 2.97 | 19.72 | 54.3 |
-| Delap | £5.3m | 3.11 | 19.46 | 62.8 |
-| Thiago | £7.9m | 3.41 | 18.72 | 59.1 |
-| Solanke | £5.8m | 2.46 | 17.30 | 63.3 |
-| Thomas-Asante | £5.0m | 2.72 | 17.00 | 51.6 |
-| Muniz | £5.3m | 2.54 | 15.99 | 56.9 |
-| Fernandez-Pardo | £5.8m | 2.47 | 14.42 | 40.1 |
-| Isidor | £5.3m | 2.38 | 13.30 | 37.4 |
+| Haaland | £15.9m | 5.41 | 31.89 | 79.8 |
+| N.Jackson | £7.0m | 4.47 | 29.46 | 69.9 |
+| Calvert-Lewin | £6.5m | 4.93 | 29.05 | 78.5 |
+| Isak | £9.1m | 5.29 | 27.48 | 71.3 |
+| Havertz | £7.5m | 4.76 | 24.14 | 64.6 |
+| Barry | £5.7m | 3.37 | 23.42 | 74.6 |
+| Evanilson | £6.6m | 3.55 | 20.57 | 63.6 |
+| Kostoulas | £5.4m | 3.87 | 19.88 | 54.3 |
+| Delap | £5.3m | 3.52 | 19.40 | 62.8 |
+| Thiago | £7.9m | 3.84 | 18.13 | 59.1 |
+| Solanke | £5.8m | 2.76 | 18.11 | 63.3 |
+| Thomas-Asante | £5.0m | 2.56 | 17.63 | 51.6 |
+| Muniz | £5.3m | 2.67 | 16.25 | 56.9 |
+| Fernandez-Pardo | £5.8m | 2.51 | 14.33 | 40.1 |
+| Isidor | £5.3m | 2.05 | 13.14 | 37.4 |
 
 ## Sources
 
