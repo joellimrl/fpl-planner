@@ -1,6 +1,6 @@
 # FPL numerical review after GW17
 
-Data collected: 2026-12-29T21:24:29.247966+00:00. Model: 0.2.0. Forecast events: 19, 20, 21, 22, 23, 24.
+Data collected: 2026-12-30T02:51:35.164494+00:00. Model: 0.2.0. Forecast events: 19, 20, 21, 22, 23, 24.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -28,7 +28,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Tzolakis | £4.7m | 4.73 | 26.56 | 80.1 |
+| Tzolakis | £4.8m | 4.73 | 26.56 | 80.1 |
 | Verbruggen | £5.0m | 4.61 | 26.22 | 80.1 |
 | Trafford | £5.2m | 4.55 | 25.08 | 80.1 |
 | Kinsky | £4.5m | 2.99 | 22.42 | 80.1 |
@@ -41,25 +41,25 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Horníček | £5.0m | 2.37 | 17.15 | 80.1 |
 | Kelleher | £5.0m | 2.89 | 16.55 | 60.6 |
 | Petrović | £4.5m | 2.45 | 16.47 | 80.1 |
-| Pickford | £5.5m | 2.71 | 16.22 | 80.1 |
+| Pickford | £5.4m | 2.71 | 16.22 | 80.1 |
 | Rushworth | £4.4m | 2.10 | 14.62 | 80.1 |
 
 ### Defenders
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| De Cuyper | £5.8m | 5.61 | 28.76 | 72.8 |
+| De Cuyper | £5.9m | 5.61 | 28.76 | 72.8 |
 | Silva | £5.3m | 4.23 | 26.70 | 80.1 |
 | Muharemović | £5.5m | 4.83 | 26.62 | 80.1 |
 | Hill | £6.0m | 4.11 | 26.14 | 80.1 |
-| Vuskovic | £5.6m | 4.76 | 25.95 | 77.0 |
+| Vuskovic | £5.7m | 4.76 | 25.95 | 77.0 |
 | Jacquet | £5.3m | 4.73 | 25.58 | 79.6 |
 | Ajayi | £4.2m | 4.49 | 25.24 | 78.8 |
 | Branthwaite | £5.5m | 4.00 | 24.99 | 76.8 |
 | Elvedi | £4.5m | 4.39 | 24.19 | 74.8 |
 | Bogle | £4.9m | 4.30 | 23.64 | 71.9 |
 | Van Hecke | £5.1m | 3.17 | 23.21 | 67.8 |
-| Hall | £5.2m | 3.36 | 22.77 | 80.0 |
+| Hall | £5.3m | 3.36 | 22.77 | 80.0 |
 | Van den Berg | £4.9m | 4.07 | 22.35 | 69.9 |
 | Gabriel | £8.4m | 4.46 | 22.25 | 80.1 |
 | Ajer | £4.8m | 4.14 | 22.00 | 71.1 |
@@ -70,13 +70,13 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Groß | £6.4m | 5.24 | 26.35 | 79.5 |
 | Szoboszlai | £6.9m | 4.84 | 26.18 | 68.6 |
-| B.Fernandes | £11.7m | 3.58 | 25.74 | 77.2 |
+| B.Fernandes | £11.8m | 3.58 | 25.74 | 77.2 |
 | Barnes | £6.7m | 4.42 | 25.69 | 77.3 |
-| Wirtz | £8.1m | 4.75 | 25.45 | 67.0 |
+| Wirtz | £8.0m | 4.75 | 25.45 | 67.0 |
 | Gibbs-White | £7.9m | 4.55 | 24.38 | 77.6 |
 | Gomez | £5.1m | 4.64 | 24.20 | 71.6 |
 | Manzambi | £6.3m | 3.73 | 24.10 | 61.5 |
-| Ødegaard | £6.8m | 4.63 | 23.41 | 73.5 |
+| Ødegaard | £6.9m | 4.63 | 23.41 | 73.5 |
 | Adams | £5.0m | 3.77 | 22.58 | 74.5 |
 | Anderson | £6.2m | 3.76 | 21.99 | 75.5 |
 | Dewsbury-Hall | £6.6m | 3.26 | 21.82 | 78.6 |
@@ -90,14 +90,14 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 |---|---:|---:|---:|---:|
 | Haaland | £15.9m | 5.41 | 31.89 | 79.8 |
 | N.Jackson | £7.0m | 4.47 | 29.46 | 69.9 |
-| Calvert-Lewin | £6.5m | 4.93 | 29.05 | 78.5 |
+| Calvert-Lewin | £6.6m | 4.93 | 29.05 | 78.5 |
 | Isak | £9.1m | 5.29 | 27.48 | 71.3 |
-| Havertz | £7.5m | 4.76 | 24.14 | 64.6 |
-| Barry | £5.7m | 3.37 | 23.42 | 74.6 |
-| Evanilson | £6.6m | 3.55 | 20.57 | 63.6 |
+| Havertz | £7.6m | 4.76 | 24.14 | 64.6 |
+| Barry | £5.6m | 3.37 | 23.42 | 74.6 |
+| Evanilson | £6.5m | 3.55 | 20.57 | 63.6 |
 | Kostoulas | £5.4m | 3.87 | 19.88 | 54.3 |
 | Delap | £5.3m | 3.52 | 19.40 | 62.8 |
-| Thiago | £7.9m | 3.84 | 18.13 | 59.1 |
+| Thiago | £8.0m | 3.84 | 18.13 | 59.1 |
 | Solanke | £5.8m | 2.76 | 18.11 | 63.3 |
 | Thomas-Asante | £5.0m | 2.56 | 17.63 | 51.6 |
 | Muniz | £5.3m | 2.67 | 16.25 | 56.9 |
