@@ -1,6 +1,6 @@
 # FPL numerical review after GW18
 
-Data collected: 2026-12-31T16:34:01.110450+00:00. Model: 0.2.0. Forecast events: 19, 20, 21, 22, 23, 24.
+Data collected: 2027-01-01T03:52:26.862246+00:00. Model: 0.2.0. Forecast events: 19, 20, 21, 22, 23, 24.
 
 This public report contains league-wide research only, never a private squad or personalised transfer plan.
 
@@ -51,12 +51,12 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Silva | £5.3m | 4.51 | 27.91 | 80.2 |
 | De Cuyper | £5.9m | 5.18 | 27.27 | 70.9 |
 | Vuskovic | £5.7m | 4.86 | 26.85 | 77.5 |
-| Elvedi | £4.5m | 4.78 | 26.25 | 74.1 |
-| Muharemović | £5.5m | 4.75 | 25.94 | 80.2 |
-| Jacquet | £5.3m | 4.51 | 24.34 | 79.8 |
+| Elvedi | £4.6m | 4.78 | 26.25 | 74.1 |
+| Muharemović | £5.6m | 4.75 | 25.94 | 80.2 |
+| Jacquet | £5.4m | 4.51 | 24.34 | 79.8 |
 | Van den Berg | £4.9m | 4.47 | 24.07 | 71.6 |
 | Branthwaite | £5.5m | 3.61 | 23.44 | 77.4 |
-| Bogle | £4.9m | 4.29 | 23.32 | 73.3 |
+| Bogle | £5.0m | 4.29 | 23.32 | 73.3 |
 | Hall | £5.3m | 3.34 | 23.19 | 80.1 |
 | Justin | £4.6m | 4.22 | 22.93 | 69.7 |
 | Van Hecke | £5.1m | 3.09 | 22.67 | 69.9 |
@@ -68,7 +68,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 
 | Player | Price | Next GW | Horizon | Expected minutes/match |
 |---|---:|---:|---:|---:|
-| Wirtz | £8.0m | 5.49 | 29.00 | 69.1 |
+| Wirtz | £8.1m | 5.49 | 29.00 | 69.1 |
 | Szoboszlai | £6.9m | 5.27 | 28.31 | 70.5 |
 | Barnes | £6.8m | 4.76 | 27.98 | 77.8 |
 | B.Fernandes | £11.8m | 3.60 | 26.25 | 77.7 |
@@ -79,7 +79,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | McGinn | £5.3m | 3.50 | 23.47 | 72.8 |
 | Adams | £5.0m | 3.94 | 23.32 | 75.4 |
 | Manzambi | £6.4m | 3.45 | 22.79 | 63.2 |
-| Rogers | £8.1m | 3.69 | 22.28 | 79.9 |
+| Rogers | £8.2m | 3.69 | 22.28 | 79.9 |
 | Neto | £6.6m | 3.64 | 22.00 | 73.2 |
 | Dewsbury-Hall | £6.6m | 3.10 | 21.25 | 79.0 |
 | Anderson | £6.2m | 3.61 | 21.03 | 76.3 |
@@ -91,7 +91,7 @@ Projected points are model estimates, not guarantees. All horizon totals are unm
 | Haaland | £15.9m | 4.97 | 29.37 | 79.9 |
 | N.Jackson | £7.0m | 4.19 | 27.97 | 70.2 |
 | Calvert-Lewin | £6.6m | 4.68 | 27.83 | 75.6 |
-| Isak | £9.1m | 5.18 | 26.46 | 71.9 |
+| Isak | £9.0m | 5.18 | 26.46 | 71.9 |
 | Havertz | £7.6m | 4.71 | 23.58 | 65.2 |
 | Thiago | £8.0m | 4.69 | 22.30 | 62.5 |
 | Kostoulas | £5.4m | 4.10 | 21.57 | 57.2 |
